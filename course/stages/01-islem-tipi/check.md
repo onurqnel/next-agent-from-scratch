@@ -1,0 +1,4 @@
+- [ ] `bun run dev` komutunu çalıştırdım ve http://127.0.0.1:3001/transactions adresini açtım.
+- [ ] Bütün örnek satırlar tabloda görünüyor.
+- [ ] Tutarlar dolar olarak görünüyor (`-$48.65` gibi). Kuruş olarak (`-4865`) görünmüyor.
+- [ ] Eksi ve artı tutarları birbirinden ayırt edebiliyorum.

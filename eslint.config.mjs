@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Kurs dosyaları (aşamalar, testler, runner) uygulama kodu değil.
+    "course/**",
   ]),
 ]);
 

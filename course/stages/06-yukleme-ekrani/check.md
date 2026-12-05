@@ -1,0 +1,5 @@
+- [ ] `/transactions` sayfasında bir dosya seçme alanı var.
+- [ ] `course/fixtures/amex-synthetic-transactions.csv` dosyasını seçince 25 satır görünüyor ve tutarlar dolar olarak yazıyor.
+- [ ] `course/fixtures/broken-date.csv` dosyasını seçince sayfa çökmüyor. Bunun yerine satır numarasını (4) içeren bir hata mesajı görünüyor.
+- [ ] Bozuk dosyadan sonra düzgün dosyayı seçince hata kayboluyor ve tablo geliyor.
+- [ ] Geliştirici araçlarının Network sekmesine baktım: dosya seçince sunucuya hiçbir istek gitmiyor.
