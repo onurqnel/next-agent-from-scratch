@@ -1,15 +1,13 @@
-# Next.js AI agents, rebuilt from scratch
+## Next.js AI Agents
 
 I'm rebuilding open-source Next.js starter for AI agents that keep working after you close the tabs.
 
 - **Decision Lab** (`/transactions`): Upload a CSV and classify records. Deterministic rules go first and a model handles the rest. A durable workflow runs the job and streams live progress to the browser.
 - **Always-on Assistant** (`/assistant`): Agent whose tasks sleep, wake on a schedule, wait for human approval and survive restarts.
 
-## Why I'm building it
-
 In [claude-code-from-scratch](https://github.com/onurqnel/claude-code-from-scratch) I wrote an agent loop by hand to see what goes on inside one. In [lead-qualifier](https://github.com/onurqnel/lead-qualifier) I put deterministic rules ahead of an LLM and sent uncertain cases to a human. This project brings both ideas into a production-style web stack.
 
-## How it works
+### How it works
 
 ```text
 CSV ─► parse + validate ─► POST /api/runs ─► validate again ─► durable workflow
@@ -76,6 +74,6 @@ bun run course
 bun run course test
 ```
 
-## License
+### License
 
 [AGPL-3.0](LICENSE)
