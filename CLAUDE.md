@@ -9,6 +9,7 @@ Bu repo, `template-next-agent` projesini sıfırdan yeniden yazmak için kurulmu
 - **Yeri:** `../template-next-agent`.
 - **Salt okunur:** oraya hiçbir şey yazma.
 - **Kullanımı:** öğrenci bir aşamayı geçtikten sonra kendi kodunu onunla karşılaştırır.
+- **Harita:** `.claude/referans.md` (öğrenciye spoiler). Referansa dalmadan önce haritayı oku ve içindeki tazelik komutunu çalıştır.
 
 ## Kurs
 
@@ -22,6 +23,11 @@ Bu repo, `template-next-agent` projesini sıfırdan yeniden yazmak için kurulmu
   - Claude çözüm kodu yazmaz.
   - İstenirse kademeli ipucu verir ve inceleme yapar; çözümü vermez.
   - Öğrenci gerçekten takıldıysa ilk adımı gösterir, gerisini ona bırakır.
+  - **İstisna, altyapı:** mantık dışındaki tekrar eden işi Claude yapar (`/altyapi`):
+    - paket kurulumu, config, shadcn bileşenleri
+    - dosya ve route yapısı, import/export ve bağlantılar
+    - bileşen ve fonksiyon imzaları, JSX/HTML yapısı, Tailwind sınıfları
+  - **Mantık her zaman öğrencide:** veri dönüşümü, doğrulama, koşullar, state güncellemeleri, hata yönetimi, testlerin ölçtüğü her şey ve aşamanın öğrettiği asıl konu. Bunlar `// TODO(sen):` olarak bırakılır.
 - **Claude'un işi:**
   - `course/` klasörü: aşamaları ve testleri yazmak. Öğrencinin her zaman en az bir modül önünde olmak.
   - Kurulum ve config desteği.

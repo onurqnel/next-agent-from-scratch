@@ -29,6 +29,7 @@ Her aşama `course/stages/NN-isim/` klasöründe durur:
 ## Kurallar
 
 - **Uygulama kodunu sen yazarsın:** `app/`, `lib/`, `components/` ve sonra gelecek olan `workflows/`, `agent/` klasörleri.
+- **Altyapı hazır gelir:** `/altyapi` komutu mantık dışındaki işi yapar: paket kurulumu, config, dosya ve route yapısı, import'lar, imzalar, JSX/HTML ve Tailwind. Mantık `// TODO(sen):` yazan yerlerde seni bekler.
 - **Kopyala-yapıştır serbest:** sadece README'lerde "Kopyala-yapıştır serbest" başlığı altındaki kurulum ve config satırları.
 - **Takılırsan:** Claude'a "Aşama 04'te takıldım, ipucu ver" de. Çözümü değil, ipucu verir.
 - **Orijinal koda bakmak:** aşamayı **geçtikten sonra** README'deki "Geçtikten sonra" bölümüyle yap.
